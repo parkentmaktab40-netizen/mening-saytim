@@ -1,13 +1,317 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Mening maktabim</title>
-</head>
-<body style="background: lightblue; text-align:center">
 
-<h1>Assalomu alaykum!</h1>
-<h2>Mening maktabim</h2>
-<p>Bizning maktabimizga xush kelibsiz!</p>
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>40-maktab | Parkent</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f8ff;
+  color: #17243b;
+}
+
+header {
+  background: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: #1d4ed8;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  text-decoration: none;
+  color: #10264b;
+  margin: 8px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #06b6d4;
+}
+
+.hero {
+  background: linear-gradient(120deg, #10264b, #2563eb, #0891b2);
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  font-size: 19px;
+}
+
+.btn {
+  display: inline-block;
+  background: #fbbf24;
+  color: #10264b;
+  padding: 13px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 55px 8%;
+}
+
+h2 {
+  color: #1d4ed8;
+  text-align: center;
+  font-size: 30px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.stat {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  width: 220px;
+  box-shadow: 0 5px 20px #0001;
+}
+
+.stat strong {
+  display: block;
+  color: #2563eb;
+  font-size: 35px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 5px 20px #0001;
+}
+
+.card h3 {
+  color: #2563eb;
+}
+
+.card p {
+  color: #64748b;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.photo {
+  background: linear-gradient(135deg, #dbeafe, #cffafe);
+  padding: 45px 10px;
+  border-radius: 15px;
+  text-align: center;
+  color: #1e40af;
+  font-weight: bold;
+}
+
+.contact {
+  background: #e0f2fe;
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+}
+
+footer {
+  background: #10264b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media(max-width:700px) {
+  .cards, .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  header {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav {
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🏫 40-MAKTAB</div>
+
+  <nav>
+    <a href="#bosh">Bosh sahifa</a>
+    <a href="#maktab">Maktab haqida</a>
+    <a href="#yonalish">Yo‘nalishlar</a>
+    <a href="#faoliyat">Faoliyat</a>
+    <a href="#galereya">Galereya</a>
+    <a href="#aloqa">Aloqa</a>
+  </nav>
+</header>
+
+<div class="hero" id="bosh">
+  <h1>40-UMUMIY O‘RTA TA’LIM MAKTABI</h1>
+  <p>Toshkent viloyati, Parkent tumani</p>
+  <h2 style="color:white">
+    Bilim bilan yuksalamiz!
+  </h2>
+  <p>Kelajak bilimli yoshlar qo‘lida!</p>
+  <a href="#maktab" class="btn">Biz haqimizda</a>
+</div>
+
+<section id="maktab">
+  <h2>🏫 Maktabimiz haqida</h2>
+  <p style="text-align:center">
+    40-umumiy o‘rta ta’lim maktabi
+    Toshkent viloyati Parkent tumanida joylashgan.
+    Maktabimizda 980 nafar o‘quvchi tahsil oladi.
+    Bizning asosiy maqsadimiz bilimli,
+    odobli va vatanparvar yoshlarni tarbiyalash.
+  </p>
+
+  <div class="stats">
+    <div class="stat">
+      <strong>980</strong>
+      Naf ar o‘quvchi
+    </div>
+
+    <div class="stat">
+      <strong>40</strong>
+      Maktab raqami
+    </div>
+
+    <div class="stat">
+      <strong>1</strong>
+      Umumiy maqsad
+    </div>
+  </div>
+</section>
+
+<section id="yonalish" style="background:#edf4ff">
+  <h2>📚 Ta’lim yo‘nalishlari</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>📖 Fanlar</h3>
+      <p>Matematika, ona tili, tarix va boshqa fanlar.</p>
+    </div>
+
+    <div class="card">
+      <h3>💻 Informatika</h3>
+      <p>Kompyuter va zamonaviy texnologiyalar.</p>
+    </div>
+
+    <div class="card">
+      <h3>🌍 Xorijiy tillar</h3>
+      <p>Ingliz tili va boshqa tillarni o‘rganish.</p>
+    </div>
+
+    <div class="card">
+      <h3>⚽ Sport</h3>
+      <p>Sog‘lom turmush tarzi va sport mashg‘ulotlari.</p>
+    </div>
+
+    <div class="card">
+      <h3>🎨 Ijod</h3>
+      <p>O‘quvchilarning ijodiy qobiliyatlarini rivojlantirish.</p>
+    </div>
+
+    <div class="card">
+      <h3>🌱 Tarbiya</h3>
+      <p>Odob, axloq va vatanparvarlik tarbiyasi.</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="faoliyat">
+  <h2>⭐ Maktab faoliyati</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>📚 Dars jarayoni</h3>
+      <p>Sifatli ta’lim va bilim olish.</p>
+    </div>
+
+    <div class="card">
+      <h3>🏆 Musobaqalar</h3>
+      <p>Fan va sport bellashuvlari.</p>
+    </div>
+
+    <div class="card">
+      <h3>🎉 Tadbirlar</h3>
+      <p>Bayramlar va ma’naviy tadbirlar.</p>
+    </div>
+  </div>
+</section>
+
+<section id="galereya" style="background:#edf4ff">
+  <h2>📸 Maktab galereyasi</h2>
+
+  <div class="gallery">
+    <div class="photo">🏫 Maktab binosi</div>
+    <div class="photo">📚 Dars jarayoni</div>
+    <div class="photo">🎉 Maktab tadbirlari</div>
+  </div>
+</section>
+
+<section id="aloqa">
+  <h2>📞 Biz bilan bog‘lanish</h2>
+
+  <div class="contact">
+    <h3>40-umumiy o‘rta ta’lim maktabi</h3>
+    <p>📍 Toshkent viloyati, Parkent tumani</p>
+    <p>✉️ Maktab ma’muriyatiga murojaat</p>
+  </div>
+</section>
+
+<footer>
+  <h3>🏫 40-MAKTAB</h3>
+  <p>Bilim — kelajak poydevori!</p>
+  <p>© 2026 Barcha huquqlar himoyalangan.</p>
+</footer>
 
 </body>
 </html>
